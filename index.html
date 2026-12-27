@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>OrbitKit — 24 everyday tools in one wheel</title><link rel=stylesheet href=style.css>
+<header><nav><a href="#" class=brand><span class=mark></span>OrbitKit</a><div class=links><a href="#tools">All tools</a><button onclick="guide.showModal()">How it works</button><a href="#faq">FAQ</a></div><button class=dark onclick="searchTools()">Open toolkit <i data-lucide=arrow-up-right></i></button></nav></header>
+<main><div class=hero><article><div class=badge><span></span> Free browser toolkit</div>
+<h1>24 tools.<br>One <em>wheel.</em></h1>
+<p>Compress images, merge PDFs, and clean up text in seconds. Everything runs right in your browser.</p>
+<div class=actions><button class=orange onclick="searchTools()">Open toolkit <kbd class=shortcut>Ctrl K</kbd></button><button class=light onclick="demo()"><i data-lucide=circle-play></i>Try demo</button></div>
+<div class=privacy><i data-lucide=shield-check></i> No uploads <b>·</b> No sign-up <b>·</b> No installation</div></article>
+<div class=play><div id=wheel><svg id=arcs viewBox="-100 -100 200 200"></svg><button class=hub aria-label="Search tools" onclick="searchTools()"><span class=mark></span></button></div><div class=tabs id=tabs></div></div></div></main>
+<section id=tools><div class=top><h2>All tools <sup>24</sup></h2><label class=search><i data-lucide=search></i><input id=query placeholder="Search tools..." type=search aria-label="Search tools"><kbd>/</kbd></label></div><div id=filters></div><div id=grid></div><p id=empty hidden>No tools found. Try “resize” or “PDF”.</p></section>
+<section id=faq><h2>Frequently asked questions</h2>
+<details><summary>Where do my files go?</summary>OrbitKit processes your files in this tab. It does not send them to a server. Reload the page to clear the working files.</details>
+<details><summary>What does the shortcut do?</summary>Press Ctrl + K on Windows or ⌘ + K on Mac to search all tools while this page is active. On a phone, tap Open toolkit.</details>
+<details><summary>What files can I use?</summary>Use JPEG, PNG or WebP images up to 40 megapixels, unlocked PDFs or pasted text. Very large files may exceed your browser’s memory. Image exports are still images and may lose metadata. JPEG fills transparency with white. PDF edits can invalidate signatures or remove interactive fields.</details>
+<details><summary>Is there a paid plan?</summary>All 24 tools are free. There is no account or subscription.</details></section>
+<footer><a class=brand href="#"><span class=mark></span>OrbitKit</a><a href="#">Back to top ↑</a></footer>
+<dialog id=guide><button class=x onclick="guide.close()">×</button><h2>How it works</h2><p>1. Choose a category under the wheel, then select a tool.</p><p>2. Pick a file or paste text. Image tools start with a sample photo. Each edit uses the original image.</p><p>3. Download the result or copy your text.</p><button class=orange onclick="guide.close();demo()">Try image compression</button></dialog>
+<dialog id=extra><button class=x aria-label="Close" onclick="extra.close()">×</button><h2 id=nameTool></h2><p id=description></p><div id=inputs></div><p id=statusLine role=status></p><a class=orange id=download hidden>Download PDF</a></dialog>
+<input type=file id=upload hidden accept="image/jpeg,image/png,image/webp"><dialog id=editor><button id=close aria-label=Close>×</button><h2 id=title></h2><img id=result alt="Edited preview"><p id=info></p><label>Tool<select id=choice></select></label><p id=settings></p><a class="cta blue" id=save hidden>Download</a><button class=cta onclick="pick()">Choose another image</button></dialog>
+<script src=lucide.min.js></script><script src=app.js></script><script src=kit.js></script><script defer src=pdf-lib.min.js></script></html>
